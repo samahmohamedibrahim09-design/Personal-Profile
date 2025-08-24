@@ -1,0 +1,151 @@
+          /* body */
+          body {
+              margin: 0;
+              background-color: #195154;
+              color: white;
+          }
+
+          /* header */
+          header {
+              display: flex;
+              justify-content: space-between;
+              background-color: #114245;
+              color: white;
+              width: 100%;
+          }
+
+          .navbar ul {
+              display: flex;
+              list-style: none;
+          }
+
+          .navbar ul li a {
+              text-decoration: none;
+              color: white;
+              margin: 10px;
+          }
+
+          .navbar ul li a:hover {
+              color: #07848b;
+          }
+
+
+          h2 {
+              margin: 10px;
+              text-shadow: 2px 2px 4px #195;
+          }
+
+          p {
+              padding: 30px;
+          }
+
+          /* Home */
+          #Home {
+              display: flex;
+          }
+
+          img {
+              width: 150px;
+              height: 150px;
+              border-radius: 50%;
+              box-shadow: 2px 2px 4px 4px #07848b;
+
+
+          }
+
+          .social-icons a {
+              font-size: 20px;
+              margin: 0 10px;
+              color: white;
+          }
+
+          .social-icons a:hover {
+              color: #07848b;
+          }
+
+          hr {
+              box-shadow: 2px 2px 4px #195;
+              ;
+          }
+
+          /* container */
+          .Container {
+
+              padding: 30px;
+              display: flex;
+              gap: 20px;
+          }
+
+          /* skiils */
+          #Skills {
+
+              border: 2px solid;
+              border-radius: 5px;
+
+          }
+
+          #Skills:hover {
+              box-shadow: 2px 2px 4px #195;
+              transform: scale(1.1);
+          }
+
+          /* education */
+
+          #Education {
+              border: 2px solid;
+              border-radius: 5px;
+          }
+
+          #Education:hover {
+              box-shadow: 2px 2px 4px #195;
+              transform: scale(1.1);
+          }
+
+          /* certificates */
+
+          #Certificates {
+              border: 2px solid;
+              border-radius: 5px;
+          }
+
+          #Certificates:hover {
+              box-shadow: 2px 2px 4px #195;
+              transform: scale(1.1);
+          }
+
+          /* projects */
+
+          #Projects {
+              border: 2px solid;
+              border-radius: 5px;
+          }
+
+          #Projects:hover {
+              box-shadow: 2px 2px 4px #195;
+              transform: scale(1.1);
+          }
+
+          /* contact */
+          #Contact {
+              text-align: center;
+          }
+
+          /* responsive */
+          @media(max-width: 600px) {
+              header {
+                  flex-wrap: wrap;
+              }
+
+              .Container {
+
+                  flex-direction: column;
+                  width: 100%;
+              }
+
+          }
+
+          @media(max-width: 992px) {
+              .Container {
+                  flex-wrap: wrap;
+              }
+          }
